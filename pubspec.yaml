@@ -1,0 +1,31 @@
+name: sms_forwarder_app
+description: "A secure SMS forwarding application for automatic credit transaction alerts. This app helps users forward important banking SMS messages to another number for backup and monitoring purposes."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  permission_handler: ^11.4.0
+  shared_preferences: ^2.2.2
+  connectivity_plus: ^5.0.2
+  http: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: true
+  image_path: "assets/icon/ats_bingo_logo.png"  # Place your ATS BINGO logo here
+  adaptive_icon_background: "#1a237e"  # Dark blue background
+  adaptive_icon_foreground: "assets/icon/ats_bingo_logo.png"

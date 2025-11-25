@@ -1,0 +1,9 @@
+# Example keystore properties file
+# Copy this file to key.properties and fill in your values
+# DO NOT commit key.properties to version control
+
+storePassword=your_keystore_password
+keyPassword=your_key_password
+keyAlias=ats_bingo_key
+storeFile=../keystore/ats_bingo_keystore.jks
+
